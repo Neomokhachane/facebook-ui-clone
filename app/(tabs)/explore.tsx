@@ -1,10 +1,11 @@
-import { Text, View } from "react-native";
+import { Text, TextInput, View } from "react-native";
 import styles from "../../styles/ScreenStyles";
 
 export default function Explore() {
   return (
     <View style={styles.container}>
-      <Text>Search Screen</Text>
+      <TextInput style={styles.searchBar} placeholder="Search Facebook" />
+      <Text style={styles.text}>Recent: Neo, John, Anna</Text>
     </View>
   );
 }
